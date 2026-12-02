@@ -25,7 +25,7 @@ export default function Experience() {
       <div className="grid gap-14 lg:grid-cols-12 lg:gap-10">
         {/* Timeline */}
         <div className="lg:col-span-7">
-          <h3 className="mb-6 font-mono text-[11px] tracking-[0.2em] text-muted uppercase">Work &amp; education</h3>
+          <h3 className="mb-6 font-mono text-[11px] tracking-[0.2em] text-muted uppercase">Work experience</h3>
           <ol ref={lineRef} className="relative">
             <span aria-hidden="true" className="absolute top-1 bottom-1 left-[5px] w-px bg-line" />
             <motion.span aria-hidden="true" style={{ scaleY: reduce ? 1 : scaleY }} className="absolute top-1 bottom-1 left-[5px] w-px origin-top bg-fg" />
