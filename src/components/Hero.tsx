@@ -162,8 +162,6 @@ export default function Hero({ ready }: { ready: boolean }) {
             className="inline-flex w-fit items-center gap-3 rounded-full border border-line bg-bg/70 px-4 py-1.5 text-[12px] text-muted backdrop-blur-sm"
           >
             <span className="text-fg">{profile.availability}</span>
-            <span className="hidden h-3 w-px bg-line sm:block" />
-            <span className="hidden sm:inline">{profile.location}</span>
           </motion.div>
 
           <motion.p {...fadeIn(0.15)} className="mt-8 flex flex-wrap items-baseline gap-x-4 gap-y-1">
@@ -248,7 +246,6 @@ export default function Hero({ ready }: { ready: boolean }) {
           </span>
           Scroll to explore
         </button>
-        <span className="hidden sm:block">B.Tech CSE · Eluru</span>
         <LocalTime />
       </motion.div>
     </section>
