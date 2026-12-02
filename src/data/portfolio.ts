@@ -4,7 +4,6 @@ export const profile = {
   name: 'Shahid Sheik',
   first: 'Shahid',
   email: 'iiiks777@gmail.com',
-  location: 'Eluru, Andhra Pradesh, India',
   timezone: 'Asia/Kolkata',
   links: {
     linkedin: 'https://www.linkedin.com/in/shahid-ibrahim-1190a2163/',
@@ -30,15 +29,7 @@ export const stats = [
   { value: 1, decimals: 0, suffix: '', label: 'Support-first mindset' },
 ];
 
-export const education = [
-  {
-    school: 'Sir C.R.R. College of Engineering',
-    place: 'Eluru, Andhra Pradesh',
-    degree: 'B.Tech, Computer Science & Engineering',
-    period: 'May 2015 — May 2019',
-    score: '',
-  },
-];
+export const education = [];
 
 export type SkillCategory = { id: string; index: string; title: string; blurb: string; skills: string[] };
 
@@ -180,14 +171,6 @@ export const timeline: TimelineItem[] = [
       'Collaborated with developers, analysts and project managers; supported weekend operations when required.',
       'Prepared evidence and documentation for SEBI audit activities and supported incident, problem and change workflows.',
     ],
-  },
-  {
-    period: 'May 2015 — May 2019',
-    title: 'B.Tech, Computer Science & Engineering',
-    org: 'Sir C.R.R. College of Engineering',
-    place: 'Eluru, Andhra Pradesh',
-    kind: 'Education',
-    points: ['Graduated with a foundation in computer science, databases and software systems.'],
   },
 ];
 
